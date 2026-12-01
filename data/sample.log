@@ -1,0 +1,44 @@
+2026-11-29 10:00:01 192.168.1.10 GET /index.html 200
+2026-11-29 10:00:03 192.168.1.11 GET /about.html 200
+2026-11-29 10:00:07 192.168.1.12 POST /login 200 user=alice
+2026-11-29 10:00:12 192.168.1.10 GET /images/logo.png 200
+2026-11-29 10:00:20 203.0.113.7 GET /products?id=5 UNION SELECT username,password FROM users 500
+2026-11-29 10:00:25 203.0.113.7 GET /products?id=5 OR 1=1 500
+2026-11-29 10:00:31 203.0.113.7 GET /admin?q=1; DROP TABLE users 500
+2026-11-29 10:00:40 198.51.100.4 GET /download?file=../../etc/passwd 403
+2026-11-29 10:00:44 198.51.100.4 GET /static/../etc/passwd 403
+2026-11-29 10:00:52 192.168.1.11 GET /contact.html 200
+2026-11-29 10:01:05 198.51.100.20 GET /comment?text=<script>alert(1)</script> 400
+2026-11-29 10:01:09 198.51.100.20 GET /profile?img=x onerror=alert(1) 400
+2026-11-29 10:01:15 192.0.2.50 GET / 200 User-Agent: sqlmap/1.5
+2026-11-29 10:01:16 192.0.2.50 GET /login 200 User-Agent: nikto
+2026-11-29 10:01:30 192.0.2.99 GET /uploads/cmd.php?c=/bin/sh 404
+2026-11-29 10:01:40 192.168.1.12 GET /help.html 200
+2026-11-29 10:01:50 10.0.0.6 sshd Failed password for guest port=22
+2026-11-29 10:02:10 10.0.0.5 sshd Failed password for admin port=22
+2026-11-29 10:02:14 10.0.0.5 sshd Failed password for admin port=22
+2026-11-29 10:02:18 10.0.0.5 sshd Failed password for root port=22
+2026-11-29 10:02:21 10.0.0.5 sshd Failed password for root port=22
+2026-11-29 10:02:25 10.0.0.5 sshd Failed password for admin port=22
+2026-11-29 10:02:29 10.0.0.5 sshd Failed password for admin port=22
+2026-11-29 10:03:00 172.16.5.9 firewall DROP tcp dport=21
+2026-11-29 10:03:01 172.16.5.9 firewall DROP tcp dport=22
+2026-11-29 10:03:02 172.16.5.9 firewall DROP tcp dport=23
+2026-11-29 10:03:03 172.16.5.9 firewall DROP tcp dport=25
+2026-11-29 10:03:04 172.16.5.9 firewall DROP tcp dport=53
+2026-11-29 10:03:05 172.16.5.9 firewall DROP tcp dport=80
+2026-11-29 10:03:06 172.16.5.9 firewall DROP tcp dport=110
+2026-11-29 10:03:07 172.16.5.9 firewall DROP tcp dport=143
+2026-11-29 10:03:08 172.16.5.9 firewall DROP tcp dport=443
+2026-11-29 10:03:09 172.16.5.9 firewall DROP tcp dport=445
+2026-11-29 10:03:10 172.16.5.9 firewall DROP tcp dport=3306
+2026-11-29 10:03:11 172.16.5.9 firewall DROP tcp dport=3389
+2026-11-29 10:04:00 10.0.0.6 sshd Failed password for guest port=22
+2026-11-29 10:04:30 192.168.1.10 GET /index.html 200
+2026-11-29 10:05:00 SYSTEM maintenance started
+2026-11-29 10:05:20 kernel: nmap scan detected on eth0
+this line is not in the usual format
+2026-11-29 10:06:10 10.0.0.6 sshd Failed password for guest port=22
+2026-11-29 10:08:20 10.0.0.6 sshd Failed password for guest port=22
+2026-11-29 10:10:30 10.0.0.6 sshd Failed password for guest port=22
+2026-11-29 10:11:00 192.168.1.12 GET /index.html 200

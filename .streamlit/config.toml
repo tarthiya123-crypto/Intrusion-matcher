@@ -1,0 +1,37 @@
+[theme]
+base = "dark"
+primaryColor = "#00E5FF"
+backgroundColor = "#060A14"
+secondaryBackgroundColor = "#0C1426"
+textColor = "#E6EDF7"
+linkColor = "#00E5FF"
+codeTextColor = "#7DD3FC"
+codeBackgroundColor = "#0A1020"
+borderColor = "#1B2B4B"
+
+redColor = "#FF3366"
+orangeColor = "#FF8C42"
+yellowColor = "#FFB020"
+greenColor = "#10B981"
+blueColor = "#38BDF8"
+violetColor = "#A855F7"
+grayColor = "#64748B"
+
+chartCategoricalColors = [
+    "#00E5FF",
+    "#FF3366",
+    "#FFB020",
+    "#A855F7",
+    "#10B981",
+    "#38BDF8",
+    "#F472B6",
+]
+
+dataframeBorderColor = "#1B2B4B"
+dataframeHeaderBackgroundColor = "#0F1A33"
+
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Space Grotesk:https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap"
+baseFontSize = 14
+linkUnderline = false
